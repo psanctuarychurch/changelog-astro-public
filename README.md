@@ -52,7 +52,8 @@ New file in `changelog/`, named `YYYY-MM-DD-short-slug.md`:
 ---
 title: "Plain-language title"
 date: "YYYY-MM-DD"
-priority: "P2-medium" # P1-high, P2-medium (default), or P3-low
+priority: "P2-medium" # P0-critical, P1-high, P2-medium (the default), P3-low or P4-normal
+time: "14:30" # optional, HH:MM 24-hour: orders entries of the same day
 repo: "github" # which project card it belongs to
 who: "Christopher W" # first name + last initial; see PEOPLE in astro/src/data/site.ts
 ---
