@@ -125,8 +125,9 @@ address.
 The donate page's "Receipts and taxes" section quotes the church's own words and links them: its
 [legal notice](https://www.psanctuary.org/legal-notice) ("Psanctuary Church is a lawfully
 incorporated Faith Based Organization operating.", read on December 24, 2026) and its
-[donation page](https://ministries.psanctuary.org/donate) ("All donations to Psanctuary (as a
-508(c)(1)(a)) are tax deductible", and its CPA line). Receipts are on request at info@psanctuary.org,
+[membership page](https://www.psanctuary.org/membership) ("Psanctuary is a 508(c)(1)(A) nonprofit church, so
+contributions are tax deductible to the extent allowed by law. Please check with your accountant.", read on
+December 24, 2026). Receipts are on request at info@psanctuary.org,
 and the kit adds "This isn't tax advice."
 
 *What to do:* if either page changes its wording, change the quote and its read date in `donate.tax` (portal,
@@ -136,7 +137,7 @@ remove the line.
 ### 🔗 Links that leave GitHub
 
 The navbar, the contact and community windows and the [map](https://psanctuarychurch.github.io/changelog-astro-public/map) point at psanctuary.org (its
-contact page and legal notice), ministries.psanctuary.org's donation page, the church's member
+contact, membership, membership help and legal notice pages), the church's member
 network on Mighty Networks (one link, for joining and for signing in) and
 [`CONTACTS.md`](https://github.com/psanctuarychurch/.github/blob/main/CONTACTS.md).
 
