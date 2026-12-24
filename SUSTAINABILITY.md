@@ -86,6 +86,8 @@ Every page has its own share image, built with the site. Telegram, iMessage, Sla
 LinkedIn keep their own copy of a link's preview for days or weeks, so after a share image changes,
 old previews linger. Cards never carry counts, so a cached one doesn't go stale on its own.
 
+The AstroLog's own card is `astro/public/social-card.jpg`: `python3 -I scripts/make-share-card.py` redraws it.
+
 *What to do:* after changing a card, refresh the important links: the steps for each app, and the
 list of pages with their own card, are in
 [`SOCIAL-PREVIEWS.md`](https://github.com/psanctuarychurch/.github/blob/main/SOCIAL-PREVIEWS.md) (for
