@@ -121,13 +121,13 @@ address.
 ### 🧾 Receipts and taxes
 
 The donate page's "Receipts and taxes" section quotes the church's own words and links them: its
-[legal notice](https://www.psanctuary.org/legal-notice) ("a lawfully incorporated 508(c)(1)(a) Faith
-Based Organization", the page's own summary) and its
+[legal notice](https://www.psanctuary.org/legal-notice) ("Psanctuary Church is a lawfully
+incorporated Faith Based Organization operating.", read on December 24, 2026) and its
 [donation page](https://ministries.psanctuary.org/donate) ("All donations to Psanctuary (as a
 508(c)(1)(a)) are tax deductible", and its CPA line). Receipts are on request at info@psanctuary.org,
 and the kit adds "This isn't tax advice."
 
-*What to do:* if either page changes its wording, change the quote in `donate.tax` (portal,
+*What to do:* if either page changes its wording, change the quote and its read date in `donate.tax` (portal,
 `arrival/org.js`) to match, word for word; never restate it as more. If the church stops saying it,
 remove the line.
 
