@@ -1,0 +1,548 @@
+<!DOCTYPE html><html lang="en" data-arrival-site="astrolog"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>This GitHub home — Changelog</title><meta name="description" content="What's been built for This GitHub home, in plain language."><link rel="icon" href="/changelog-astro-public/favicon-day-night.svg" type="image/svg+xml"><link rel="alternate icon" href="/changelog-astro-public/favicon.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Young+Serif&display=swap"><link rel="stylesheet" href="https://unpkg.com/@phosphor-icons/web@2.1.1/src/regular/style.css"><!-- Link previews (Telegram, iMessage, Slack, Discord…): every URL absolute, a real 1200×630 JPEG.
+         Each changelog entry and library write-up passes its own card. --><link rel="canonical" href="https://psanctuarychurch.github.io/changelog-astro-public/changelog/github"><meta property="og:site_name" content="Psanctuary Church AstroLog"><meta property="og:type" content="website"><meta property="og:url" content="https://psanctuarychurch.github.io/changelog-astro-public/changelog/github"><meta property="og:title" content="This GitHub home — Changelog"><meta property="og:description" content="What's been built for This GitHub home, in plain language."><meta property="og:image" content="https://psanctuarychurch.github.io/changelog-astro-public/og/page/porch.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Psanctuary Church, The AstroLog: what changed, how it works, and every public change, in plain words. Beside the words, a golden spore print."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="This GitHub home — Changelog"><meta name="twitter:description" content="What's been built for This GitHub home, in plain language."><meta name="twitter:image" content="https://psanctuarychurch.github.io/changelog-astro-public/og/page/porch.jpg"><meta name="twitter:image:alt" content="Psanctuary Church, The AstroLog: what changed, how it works, and every public change, in plain words. Beside the words, a golden spore print."><!-- The arrival kit, served from the entry portal so both sites load the same files: the modes,
+         motion, contrast and cursor choice (applied before first paint), the first-visit splash, the
+         welcome guide, "/" search and the avatars. Load order matters: kit CSS, the family's org.css,
+         then ours (imported above, so Astro injects it after these links). --><link rel="stylesheet" href="https://psanctuarychurch.github.io/arrival/arrival.css"><link rel="stylesheet" href="https://psanctuarychurch.github.io/arrival/org.css"><!-- The cookie in the corner (my-template patterns/the-cookie 1.1): what these pages keep on this device. --><link rel="stylesheet" href="/changelog-astro-public/cookie/cookie.css"><script src="https://psanctuarychurch.github.io/arrival/org.js"></script><script src="https://psanctuarychurch.github.io/arrival/arrival.js"></script><link rel="stylesheet" href="/changelog-astro-public/_astro/Base.n9f4xxy6.css"><style>.content-section[data-astro-cid-4btd2qwq]{max-width:42rem;margin:0 auto;padding:2.5rem 1.25rem 3rem}.back[data-astro-cid-4btd2qwq]{margin:0 0 1rem}.back[data-astro-cid-4btd2qwq] a[data-astro-cid-4btd2qwq]{color:var(--muted);align-items:center;gap:.35rem;font-size:.9rem;text-decoration:none;display:inline-flex}.back[data-astro-cid-4btd2qwq] a[data-astro-cid-4btd2qwq]:hover{color:var(--accent)}h1[data-astro-cid-4btd2qwq]{margin:0 0 1.5rem;font-size:clamp(2rem,5vw,2.4rem);line-height:1.12}.controls[data-astro-cid-4btd2qwq]{flex-wrap:wrap;align-items:center;gap:.75rem;margin-bottom:1.5rem;display:flex}#search-input[data-astro-cid-4btd2qwq]{border:1px solid var(--border);background:var(--surface);min-width:12rem;color:inherit;font:inherit;border-radius:10px;flex:1;padding:.6rem .9rem;font-size:.95rem}.priority-filters[data-astro-cid-4btd2qwq]{flex-wrap:wrap;gap:.35rem;display:flex}.filter-pill[data-astro-cid-4btd2qwq]{font:inherit;border:1px solid var(--border);color:var(--muted);cursor:pointer;background:0 0;border-radius:999px;padding:.4rem .6rem;font-size:.82rem;font-weight:600}.filter-pill[data-astro-cid-4btd2qwq].active{background:var(--accent);border-color:var(--accent);color:var(--on-accent)}.changelog-list[data-astro-cid-4btd2qwq]{border-top:1px solid var(--border);margin:0;padding:0;list-style:none}.changelog-list[data-astro-cid-4btd2qwq] a[data-astro-cid-4btd2qwq]{border-bottom:1px solid var(--border);color:inherit;flex-direction:column;gap:.35rem;padding:1rem .25rem;text-decoration:none;display:flex}.changelog-list[data-astro-cid-4btd2qwq] a[data-astro-cid-4btd2qwq]:hover .entry-title[data-astro-cid-4btd2qwq]{color:var(--accent)}.entry-title[data-astro-cid-4btd2qwq]{font-family:var(--font-heading);font-size:1.2rem;line-height:1.3}.entry-meta[data-astro-cid-4btd2qwq]{color:var(--muted);align-items:center;gap:.6rem;font-size:.85rem;display:flex}.priority-badge[data-astro-cid-4btd2qwq]{background:var(--chip);color:var(--on-chip);box-shadow:inset 0 0 0 1px color-mix(in srgb, var(--foreground) 35%, transparent);border-radius:999px;padding:.08rem .55rem;font-size:.75rem;font-weight:600}.priority-P0-critical[data-astro-cid-4btd2qwq]{--chip:#c62a1f;--on-chip:#fff}.priority-P1-high[data-astro-cid-4btd2qwq]{--chip:#f2c230;--on-chip:#1a1405}.priority-P2-medium[data-astro-cid-4btd2qwq]{--chip:#1f7a45;--on-chip:#fff}.priority-P3-low[data-astro-cid-4btd2qwq]{--chip:#2159c9;--on-chip:#fff}.priority-P4-normal[data-astro-cid-4btd2qwq]{--chip:#7b3fd0;--on-chip:#fff}.filter-pill[data-astro-cid-4btd2qwq][data-priority]:not([data-priority=all]):before{content:"";background:var(--dot);width:.55em;height:.55em;box-shadow:0 0 0 1px color-mix(in srgb, var(--foreground) 45%, transparent);border-radius:50%;margin-right:.4em;display:inline-block}.filter-pill[data-astro-cid-4btd2qwq][data-priority=P0-critical]{--dot:#c62a1f}.filter-pill[data-astro-cid-4btd2qwq][data-priority=P1-high]{--dot:#f2c230}.filter-pill[data-astro-cid-4btd2qwq][data-priority=P2-medium]{--dot:#1f7a45}.filter-pill[data-astro-cid-4btd2qwq][data-priority=P3-low]{--dot:#2159c9}.filter-pill[data-astro-cid-4btd2qwq][data-priority=P4-normal]{--dot:#7b3fd0}.entry-who[data-astro-cid-4btd2qwq]{align-items:center;gap:.4rem;display:inline-flex}.no-results[data-astro-cid-4btd2qwq]{color:var(--muted);margin-top:1.25rem}
+</style></head><body><canvas id="sporefield-canvas" aria-hidden="true" data-astro-cid-s5k562us></canvas><script defer src="https://psanctuarychurch.github.io/arrival/sporefield.js"></script><a class="skip" href="#main">Skip to content</a><!-- One row at every width: the brand, the kit's navbar (from org.js: it folds into "More", then a
+         Menu button below 1100px, rather than wrapping) and the kit's tools. --><header class="site-header"><a href="/changelog-astro-public/" class="brand" aria-label="Psanctuary Church AstroLog, porch"><svg xmlns="http://www.w3.org/2000/svg" viewBox="-32 -32 64 64" class="mark" aria-hidden="true"><g stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><line x1="8.00" y1="0.00" x2="26.00" y2="0.00"/><line x1="16.63" y1="3.53" x2="25.43" y2="5.41"/><line x1="7.31" y1="3.25" x2="23.75" y2="10.58"/><line x1="13.75" y1="9.99" x2="21.03" y2="15.28"/><line x1="5.35" y1="5.95" x2="17.40" y2="19.32"/><line x1="8.50" y1="14.72" x2="13.00" y2="22.52"/><line x1="2.47" y1="7.61" x2="8.03" y2="24.73"/><line x1="1.78" y1="16.91" x2="2.72" y2="25.86"/><line x1="-0.84" y1="7.96" x2="-2.72" y2="25.86"/><line x1="-5.25" y1="16.17" x2="-8.03" y2="24.73"/><line x1="-4.00" y1="6.93" x2="-13.00" y2="22.52"/><line x1="-11.38" y1="12.63" x2="-17.40" y2="19.32"/><line x1="-6.47" y1="4.70" x2="-21.03" y2="15.28"/><line x1="-15.53" y1="6.91" x2="-23.75" y2="10.58"/><line x1="-7.83" y1="1.66" x2="-25.43" y2="5.41"/><line x1="-17.00" y1="0.00" x2="-26.00" y2="0.00"/><line x1="-7.83" y1="-1.66" x2="-25.43" y2="-5.41"/><line x1="-15.53" y1="-6.91" x2="-23.75" y2="-10.58"/><line x1="-6.47" y1="-4.70" x2="-21.03" y2="-15.28"/><line x1="-11.38" y1="-12.63" x2="-17.40" y2="-19.32"/><line x1="-4.00" y1="-6.93" x2="-13.00" y2="-22.52"/><line x1="-5.25" y1="-16.17" x2="-8.03" y2="-24.73"/><line x1="-0.84" y1="-7.96" x2="-2.72" y2="-25.86"/><line x1="1.78" y1="-16.91" x2="2.72" y2="-25.86"/><line x1="2.47" y1="-7.61" x2="8.03" y2="-24.73"/><line x1="8.50" y1="-14.72" x2="13.00" y2="-22.52"/><line x1="5.35" y1="-5.95" x2="17.40" y2="-19.32"/><line x1="13.75" y1="-9.99" x2="21.03" y2="-15.28"/><line x1="7.31" y1="-3.25" x2="23.75" y2="-10.58"/><line x1="16.63" y1="-3.53" x2="25.43" y2="-5.41"/></g><circle r="28.5" fill="none" stroke="currentColor" stroke-width="1.6" opacity="0.55"/><circle r="5" fill="currentColor"/></svg><span class="brand-title arr-brand-text">Psanctuary Church<span class="brand-log"> AstroLog</span></span></a><arrival-nav current="changelog"></arrival-nav><arrival-controls></arrival-controls></header><main id="main"><section class="content-section" data-astro-cid-4btd2qwq><p class="back" data-astro-cid-4btd2qwq><a href="/changelog-astro-public/changelog" data-astro-cid-4btd2qwq><i class="ph ph-arrow-left" data-astro-cid-4btd2qwq></i> All projects</a></p><h1 data-astro-cid-4btd2qwq>This GitHub home</h1><div class="controls" data-astro-cid-4btd2qwq><input type="search" id="search-input" placeholder="Search entries" aria-label="Search changelog entries" data-astro-cid-4btd2qwq><div class="priority-filters" role="group" aria-label="Filter by priority" data-astro-cid-4btd2qwq><button class="filter-pill active" data-priority="all" aria-pressed="true" data-astro-cid-4btd2qwq>All</button><button class="filter-pill" data-priority="P0-critical" aria-pressed="false" data-astro-cid-4btd2qwq>Critical</button><button class="filter-pill" data-priority="P1-high" aria-pressed="false" data-astro-cid-4btd2qwq>High</button><button class="filter-pill" data-priority="P2-medium" aria-pressed="false" data-astro-cid-4btd2qwq>Medium</button><button class="filter-pill" data-priority="P3-low" aria-pressed="false" data-astro-cid-4btd2qwq>Low</button><button class="filter-pill" data-priority="P4-normal" aria-pressed="false" data-astro-cid-4btd2qwq>Normal</button></div></div><ul class="changelog-list" id="changelog-list" data-astro-cid-4btd2qwq><li class="changelog-item" data-priority="P3-low" data-search="up and down, from any page christopher with alfred <div class=&quot;tldr&quot;><i class=&quot;ph ph-arrows-down-up&quot;></i> <span><strong>tl;dr:</strong> psanctuary church's front site now has one press to the top and one to the foot, on the page and in the cookie's card, and shows how far you have read.</span></div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+## what changed
+
+- two round buttons stand at the right end of the bar at the foot of every page: back to the top, with a ring that fills as you read, and down to the foot of the page.
+- a thin line under the menu fills as you read.
+- “more below” shows while a long page is still at its top.
+- the cookie's card has its own two buttons when it is longer than the screen.
+- with less motion asked for, the page jumps instead of gliding. all of it works by keyboard.
+
+## why
+
+so that nobody has to scroll a long way back, or wonder whether there is more.
+
+## where to see it
+
+- [psanctuary church's front site](https://psanctuarychurch.github.io/)
+
+</details>" data-astro-cid-4btd2qwq><a href="/changelog-astro-public/changelog/github/2026-12-24-up-and-down-from-any-page" data-astro-cid-4btd2qwq><span class="entry-title" data-astro-cid-4btd2qwq>Up and down, from any page<span data-arr-new-tag hidden data-astro-cid-4btd2qwq></span></span><span class="entry-meta" data-astro-cid-4btd2qwq><span class="priority-badge priority-P3-low" data-astro-cid-4btd2qwq>Low</span><span class="entry-date tabular" data-astro-cid-4btd2qwq>2026-12-24</span><span class="entry-who" data-astro-cid-4btd2qwq><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="20"></arrival-avatar></span>Christopher with Alfred</span></span></a></li><li class="changelog-item" data-priority="P2-medium" data-search="receipts and taxes, from the church's pages as they read today christopher with alfred <div class=&quot;tldr&quot;><i class=&quot;ph ph-receipt&quot;></i> <span><strong>tl;dr:</strong> the giving page of psanctuary church's front site now quotes the church's membership page on taxes and its membership help page on receipts, each as read on december 24, 2026.</span></div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+## what changed
+
+- **taxes.** the [giving page](https://psanctuarychurch.github.io/donate/) quotes the church's [membership page](https://www.psanctuary.org/membership): “psanctuary is a 508(c)(1)(a) nonprofit church, so contributions are tax deductible to the extent allowed by law. please check with your accountant.” it quoted an older donation page before.
+- **receipts.** it quotes the church's [membership help page](https://www.psanctuary.org/manage-membership): “email us with the year you need and we'll send a summary of your gifts and membership payments.”
+- **the church's description of itself.** the github profile quotes the [home page](https://www.psanctuary.org)'s description as it reads now: “the sacred mushroom is our sacrament”.
+- **the calendar.** the sunday service note now takes its closing time from the church's [sunday page](https://www.psanctuary.org/sunday): “by 11:30”.
+- **spanish.** the new spanish wording on the giving page has not been reviewed by a speaker.
+
+## why
+
+christopher asked for a fresh read of the church's site, so these pages say what the church says today.
+
+</details>" data-astro-cid-4btd2qwq><a href="/changelog-astro-public/changelog/github/2026-12-24-receipts-and-taxes-from-todays-pages" data-astro-cid-4btd2qwq><span class="entry-title" data-astro-cid-4btd2qwq>Receipts and taxes, from the church&#39;s pages as they read today<span data-arr-new-tag hidden data-astro-cid-4btd2qwq></span></span><span class="entry-meta" data-astro-cid-4btd2qwq><span class="priority-badge priority-P2-medium" data-astro-cid-4btd2qwq>Medium</span><span class="entry-date tabular" data-astro-cid-4btd2qwq>2026-12-24</span><span class="entry-who" data-astro-cid-4btd2qwq><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="20"></arrival-avatar></span>Christopher with Alfred</span></span></a></li><li class="changelog-item" data-priority="P3-low" data-search="a disclaimer in plain words christopher with alfred <div class=&quot;tldr&quot;><i class=&quot;ph ph-scroll&quot;></i> <span><strong>tl;dr:</strong> a short page now says what this home is, what it does not promise, and how to ask for a correction.</span></div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+#### what changed
+
+- a new page, the disclaimer, says who set this home up and that it is offered as it is, with no warranty.
+- it says that nothing here is legal, medical, financial, tax or trading advice.
+- it says who decides about this home, and how to ask for a correction or a removal.
+- the front page and the licence note link to it. no licence was changed.
+
+#### why
+
+so that a visitor knows what to expect before relying on anything here.
+
+#### where to see it
+
+- [disclaimer](https://github.com/psanctuarychurch/.github/blob/main/disclaimer.md), [what the licences mean](https://github.com/psanctuarychurch/.github/blob/main/license-note.md)
+
+</details>" data-astro-cid-4btd2qwq><a href="/changelog-astro-public/changelog/github/2026-12-24-a-disclaimer-in-plain-words" data-astro-cid-4btd2qwq><span class="entry-title" data-astro-cid-4btd2qwq>A disclaimer in plain words<span data-arr-new-tag hidden data-astro-cid-4btd2qwq></span></span><span class="entry-meta" data-astro-cid-4btd2qwq><span class="priority-badge priority-P3-low" data-astro-cid-4btd2qwq>Low</span><span class="entry-date tabular" data-astro-cid-4btd2qwq>2026-12-24</span><span class="entry-who" data-astro-cid-4btd2qwq><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="20"></arrival-avatar></span>Christopher with Alfred</span></span></a></li><li class="changelog-item" data-priority="P2-medium" data-search="ways to give, one press from the foot of every page christopher with alfred <div class=&quot;tldr&quot;><i class=&quot;ph ph-heart&quot;></i> <span><strong>tl;dr:</strong> “donate” at the foot of every page of psanctuary church's front site now opens the ways to give in a window over the page you are on. the giving page is still there, and it quotes the church's legal notice as it reads today.</span></div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+## what changed
+
+- **a window at the foot of every page.** it shows the same way to give as the [giving page](https://psanctuarychurch.github.io/donate/), a link to the church's own page. this site still takes no payment and keeps nothing.
+- **it works from the keyboard** and tells a screen reader what it is, in english and in spanish. without javascript, the link goes to the giving page as before.
+- **the legal notice, word for word.** the giving page quotes the church's [legal notice](https://www.psanctuary.org/legal-notice) as it was read on december 24, 2026: “psanctuary church is a lawfully incorporated faith based organization operating.”
+
+## why
+
+christopher asked for both a page and a window, and for the record of the church's own words to be kept straight.
+
+</details>" data-astro-cid-4btd2qwq><a href="/changelog-astro-public/changelog/github/2026-12-24-ways-to-give-in-a-window" data-astro-cid-4btd2qwq><span class="entry-title" data-astro-cid-4btd2qwq>Ways to give, one press from the foot of every page<span data-arr-new-tag hidden data-astro-cid-4btd2qwq></span></span><span class="entry-meta" data-astro-cid-4btd2qwq><span class="priority-badge priority-P2-medium" data-astro-cid-4btd2qwq>Medium</span><span class="entry-date tabular" data-astro-cid-4btd2qwq>2026-12-24</span><span class="entry-who" data-astro-cid-4btd2qwq><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="20"></arrival-avatar></span>Christopher with Alfred</span></span></a></li><li class="changelog-item" data-priority="P3-low" data-search="the record's shared link now matches the front door's christopher with alfred <div class=&quot;tldr&quot;><i class=&quot;ph ph-share-network&quot;></i> <span><strong>tl;dr:</strong> the picture that appears when someone shares a link to this record is redrawn to match the front page's, with the golden spore print.</span></div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+## what changed
+
+- **this record's card** now matches the front page's new one: the church's name, the name of the record, what it holds, and the golden spore print.
+- **the mark is copied as it is** from the brand assets. nothing was redrawn.
+- **larger words,** so a card can be read at the small size a phone shows, and a matching description for people who use a screen reader.
+- **the map** shows the front page's real card.
+- **the earlier cards,** from 13 october 2026, are kept beside the new ones.
+
+## good to know
+
+chat apps keep their own copy of a link's picture, so an older one can go on showing for a while.
+
+</details>" data-astro-cid-4btd2qwq><a href="/changelog-astro-public/changelog/github/2026-12-24-the-cards-shared-links-show" data-astro-cid-4btd2qwq><span class="entry-title" data-astro-cid-4btd2qwq>The record&#39;s shared link now matches the front door&#39;s<span data-arr-new-tag hidden data-astro-cid-4btd2qwq></span></span><span class="entry-meta" data-astro-cid-4btd2qwq><span class="priority-badge priority-P3-low" data-astro-cid-4btd2qwq>Low</span><span class="entry-date tabular" data-astro-cid-4btd2qwq>2026-12-24</span><span class="entry-who" data-astro-cid-4btd2qwq><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="20"></arrival-avatar></span>Christopher with Alfred</span></span></a></li><li class="changelog-item" data-priority="P3-low" data-search="the rule pages open with plain words christopher with alfred <div class=&quot;tldr&quot;><i class=&quot;ph ph-scroll&quot;></i> <span><strong>tl;dr:</strong> the pages that say how to suggest a change, how to report a security problem and what may be reused now open with a few plain lines.</span></div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+#### what changed
+
+- the contributing page starts with &quot;in short&quot;, explains each github word the first time, and sets out the road a change travels.
+- the security page now leads with a way to reach someone that works today, because github's private report button is not switched on for every repository here.
+- a new page explains the licences in everyday words. it is an explanation, not a licence, and no licence was changed.
+- the trademarks page gained a short summary at the top.
+
+#### why
+
+so that someone new to github can understand each page in about a minute.
+
+#### where to see it
+
+- [contributing](https://github.com/psanctuarychurch/.github/blob/main/contributing.md), [security](https://github.com/psanctuarychurch/.github/blob/main/security.md), [what the licences mean](https://github.com/psanctuarychurch/.github/blob/main/license-note.md), [trademarks](https://github.com/psanctuarychurch/.github/blob/main/trademarks.md)
+
+</details>" data-astro-cid-4btd2qwq><a href="/changelog-astro-public/changelog/github/2026-12-24-the-rule-pages-in-plain-words" data-astro-cid-4btd2qwq><span class="entry-title" data-astro-cid-4btd2qwq>The rule pages open with plain words<span data-arr-new-tag hidden data-astro-cid-4btd2qwq></span></span><span class="entry-meta" data-astro-cid-4btd2qwq><span class="priority-badge priority-P3-low" data-astro-cid-4btd2qwq>Low</span><span class="entry-date tabular" data-astro-cid-4btd2qwq>2026-12-24</span><span class="entry-who" data-astro-cid-4btd2qwq><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="20"></arrival-avatar></span>Christopher with Alfred</span></span></a></li><li class="changelog-item" data-priority="P3-low" data-search="share the front door, and the golden spore print comes with it christopher with alfred <div class=&quot;tldr&quot;><i class=&quot;ph ph-share-network&quot;></i> <span><strong>tl;dr:</strong> the picture that appears when someone shares a link to psanctuary church's front page on github is redrawn. it now shows the church's name, its line from the front page, and the golden spore print.</span></div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+## what changed
+
+- **the same words as the front page.** the card carries psanctuary church's name and its own line: “a space for community rooted in sincerity and cultivated by the mushroom.”
+- **the church's own mark.** the golden spore print is copied as it is from the brand assets. nothing was redrawn.
+- **larger words,** so the card can be read at the small size a phone shows.
+- **a matching description** for people who use a screen reader.
+- **the earlier card,** from 13 october 2026, is kept beside the new one.
+
+## why
+
+christopher asked what the picture was. it was older than the front page and the banner it stands for, so it was drawn again to match them.
+
+## good to know
+
+chat apps keep their own copy of a link's picture, so an older one can go on showing for a while.
+
+## where to see it
+
+- [the card](https://psanctuarychurch.github.io/social-card.jpg)
+- [psanctuarychurch.github.io](https://psanctuarychurch.github.io/)
+
+</details>" data-astro-cid-4btd2qwq><a href="/changelog-astro-public/changelog/github/2026-12-23-the-card-a-shared-link-shows" data-astro-cid-4btd2qwq><span class="entry-title" data-astro-cid-4btd2qwq>Share the front door, and the golden spore print comes with it<span data-arr-new-tag hidden data-astro-cid-4btd2qwq></span></span><span class="entry-meta" data-astro-cid-4btd2qwq><span class="priority-badge priority-P3-low" data-astro-cid-4btd2qwq>Low</span><span class="entry-date tabular" data-astro-cid-4btd2qwq>2026-12-23</span><span class="entry-who" data-astro-cid-4btd2qwq><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="20"></arrival-avatar></span>Christopher with Alfred</span></span></a></li><li class="changelog-item" data-priority="P3-low" data-search="a coach's page for whoever arrives to help christopher with alfred <div class=&quot;tldr&quot;><i class=&quot;ph ph-compass&quot;></i> <span><strong>tl;dr:</strong> the home's public <code>.github</code> repository gains a coach's page for whoever arrives to help, and the church's officers added to the contacts page.</span></div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+## what changed
+
+- **a coach's page:** who looks after this home on github, how a change travels and what a helper never does here.
+- **officers:** named on the contacts page as the church's own about page names them.
+- **a short deck:** how a helper works in this home, for the community and its web developers.
+
+## why
+
+a helper or a person who arrives here can read the manners of the home in one place before changing anything.
+
+</details>" data-astro-cid-4btd2qwq><a href="/changelog-astro-public/changelog/github/2026-12-23-a-coachs-page" data-astro-cid-4btd2qwq><span class="entry-title" data-astro-cid-4btd2qwq>A coach&#39;s page for whoever arrives to help<span data-arr-new-tag hidden data-astro-cid-4btd2qwq></span></span><span class="entry-meta" data-astro-cid-4btd2qwq><span class="priority-badge priority-P3-low" data-astro-cid-4btd2qwq>Low</span><span class="entry-date tabular" data-astro-cid-4btd2qwq>2026-12-23</span><span class="entry-who" data-astro-cid-4btd2qwq><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="20"></arrival-avatar></span>Christopher with Alfred</span></span></a></li><li class="changelog-item" data-priority="P3-low" data-search="the golden spore print, on every page we print christopher with alfred <div class=&quot;tldr&quot;><i class=&quot;ph ph-printer&quot;></i> <span><strong>tl;dr:</strong> psanctuary church's printed proposals and procedures now carry the golden spore print, large and faint, under the words of every page. one loose sheet says whose it is.</span></div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+## what changed
+
+- **every page, not only the first.** until now the church's pages carried their mark only at the foot, small. now the mark sits in the middle of each page, five inches wide, at a tenth of its strength.
+- **under the words.** the text stays as dark as it was, and no document grew by a page. tables, code and diagrams let the mark through. screenshots stay clean.
+- **the same picture as before.** it is psanctuary church's own spore print in gold, copied as it is from the brand assets. nothing was redrawn.
+- **older pdfs** take it the next time they are printed.
+
+## why
+
+christopher asked for it on 22 december 2026: a watermark on every page, just like the footers, so that when someone is handed a single page they know at a glance, from a distance, what it belongs to.
+
+</details>" data-astro-cid-4btd2qwq><a href="/changelog-astro-public/changelog/github/2026-12-22-a-mark-on-every-printed-page" data-astro-cid-4btd2qwq><span class="entry-title" data-astro-cid-4btd2qwq>The golden spore print, on every page we print<span data-arr-new-tag hidden data-astro-cid-4btd2qwq></span></span><span class="entry-meta" data-astro-cid-4btd2qwq><span class="priority-badge priority-P3-low" data-astro-cid-4btd2qwq>Low</span><span class="entry-date tabular" data-astro-cid-4btd2qwq>2026-12-22</span><span class="entry-who" data-astro-cid-4btd2qwq><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="20"></arrival-avatar></span>Christopher with Alfred</span></span></a></li><li class="changelog-item" data-priority="P4-normal" data-search="the reading room's sign: a door christopher with alfred <div class=&quot;tldr&quot;><i class=&quot;ph ph-door-open&quot;></i> <span><strong>tl;dr:</strong> the reading room now has a sign of its own: a door, an arch with a mark at its centre, in psanctuary church's colours. it shows in the browser tab, on a phone's home screen and on android.</span></div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+## what changed
+
+- **the tab:** the door, in psanctuary church's own colours. before, the tab showed another page's sign.
+- **a phone and android:** the same door, filled to the edges, through a small web app manifest. before, a phone showed a screenshot of the page.
+- **the same door everywhere:** every home's reading room now wears it, each in its own colours, so a reader knows a reading room by its door.
+
+## why
+
+christopher saw the doors in every home's colours and said: &quot;doors all look great!&quot;
+
+## where to see it
+
+- [the church's reading room](https://psanctuarychurch.github.io/reading-room-public/)
+
+</details>" data-astro-cid-4btd2qwq><a href="/changelog-astro-public/changelog/github/2026-12-15-the-door-for-the-reading-room" data-astro-cid-4btd2qwq><span class="entry-title" data-astro-cid-4btd2qwq>The reading room&#39;s sign: a door<span data-arr-new-tag hidden data-astro-cid-4btd2qwq></span></span><span class="entry-meta" data-astro-cid-4btd2qwq><span class="priority-badge priority-P4-normal" data-astro-cid-4btd2qwq>Normal</span><span class="entry-date tabular" data-astro-cid-4btd2qwq>2026-12-15</span><span class="entry-who" data-astro-cid-4btd2qwq><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="20"></arrival-avatar></span>Christopher with Alfred</span></span></a></li><li class="changelog-item" data-priority="P4-normal" data-search="where welcome is, said in the reading room christopher with alfred <div class=&quot;tldr&quot;><i class=&quot;ph ph-hand-waving&quot;></i> <span><strong>tl;dr:</strong> the reading room's front page now says, in two sentences, what the cookie at the bottom left of psanctuary church's sites shows, and that welcome, at the foot of every page and in the cookie's card, opens &quot;choose how you arrive&quot; again at any time.</span></div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+## 📖 in the reading room
+
+the page a newcomer is first sent to in the reading room now says, in two sentences, what the cookie at the bottom left shows, and that **welcome**, at the foot of every page and in the cookie's card, opens the welcome again at any time.
+
+</details>" data-astro-cid-4btd2qwq><a href="/changelog-astro-public/changelog/github/2026-12-14-where-welcome-is-in-the-reading-room" data-astro-cid-4btd2qwq><span class="entry-title" data-astro-cid-4btd2qwq>Where Welcome is, said in the reading room<span data-arr-new-tag hidden data-astro-cid-4btd2qwq></span></span><span class="entry-meta" data-astro-cid-4btd2qwq><span class="priority-badge priority-P4-normal" data-astro-cid-4btd2qwq>Normal</span><span class="entry-date tabular" data-astro-cid-4btd2qwq>2026-12-14</span><span class="entry-who" data-astro-cid-4btd2qwq><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="20"></arrival-avatar></span>Christopher with Alfred</span></span></a></li><li class="changelog-item" data-priority="P2-medium" data-search="every entry carries a time, and the ledger's badges wear the five colours christopher w, with alfred (claude code) <div class=&quot;tldr&quot;><i class=&quot;ph ph-clock&quot;></i> <span><strong>tl;dr:</strong> from 15 december 2026 every entry in this record must say the time of day it was written, in new york time. if it does not, the build stops and names the file. every older entry was given its time from the moment its file was first committed, and the list shows the same order as before. the ledger's priority badges now wear the same five colours as the entries.</span></div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+## what changed
+
+**a time on every entry.** each entry already had a day. it now also has a time of day, written `time: &quot;hh:mm&quot;`, 24 hours,
+in new york time. from 15 december 2026 on, an entry without one is refused: the build stops with one sentence that names
+the file, so a missing time is found before anything is published, never after.
+
+**the older entries.** every entry from before has been given its time too: the moment its file was first committed,
+read from the record of changes and turned into new york time. where two or more entries share a day, the list showed
+them in one order and still shows them in that order; a few times were moved by minutes so that the order did not change.
+nothing else in any entry was touched.
+
+**the ledger's badges.** where the ledger names how much a change mattered, the badge now has the same five colours as
+the entries: red for critical, yellow for high, green for medium, blue for low and violet for normal. the tags `[p0]`
+to `[p4]` at the start of a change's name are read too.
+
+## why
+
+a day with several entries could only be put in order by the name of the file, which says nothing about when the work
+happened. a time on every entry settles that for good, and a check at build time keeps it settled.
+
+## where to see it
+
+the list of entries under **changelog**, newest first, and the **ledger** page. how to write the time is in this
+repository's `agents.md` (or its readme), and `scripts/check-entry-times.py` is the check the build runs first.
+
+</details>" data-astro-cid-4btd2qwq><a href="/changelog-astro-public/changelog/github/2026-12-14-every-entry-carries-a-time" data-astro-cid-4btd2qwq><span class="entry-title" data-astro-cid-4btd2qwq>Every entry carries a time, and the Ledger&#39;s badges wear the five colours<span data-arr-new-tag hidden data-astro-cid-4btd2qwq></span></span><span class="entry-meta" data-astro-cid-4btd2qwq><span class="priority-badge priority-P2-medium" data-astro-cid-4btd2qwq>Medium</span><span class="entry-date tabular" data-astro-cid-4btd2qwq>2026-12-14</span><span class="entry-who" data-astro-cid-4btd2qwq><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="20"></arrival-avatar></span>Christopher W, with Alfred (Claude Code)</span></span></a></li><li class="changelog-item" data-priority="P3-low" data-search="psanctuary church: the tab follows day and night, the phone icon goes light christopher with alfred <div class=&quot;tldr&quot;><i class=&quot;ph ph-device-mobile&quot;></i> <span><strong>tl;dr:</strong> the browser tab now shows the gold spore print in its light form on a light tab and its dark form on a dark one, by the device's own setting. saved to a phone's home screen, psanctuary church shows the gold spore print on its light tint, in place of a screenshot.</span></div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+## what changed
+
+- **the tab follows the device.** one small drawing holds both forms of the gold spore print and shows the one that suits the tab. this astrolog's tab does the same.
+- **on a phone:** the gold spore print on the tint #dbeafe, filled to the edges. the same picture is at the front of the address, so the procedures, legal and reading-room pages get it too, with a `favicon.ico` for the tabs that had none.
+- **android:** a web app manifest gives android the picture to fill its own shape, and a single-colour form.
+- **nothing is loaded from elsewhere.**
+
+## why
+
+christopher checked the small pictures every site shows, side by side, and chose these on 14 december 2026. a phone paints a clear ground black, and android sets an icon on a white shape unless the site gives it a picture to fill its own shape: these pictures are made for both. for the phone he preferred the light way (“'the other way' [is] more desirable”), with day or night for the tab by the device.
+
+## where to see it
+
+- [psanctuarychurch.github.io](https://psanctuarychurch.github.io/)
+
+</details>" data-astro-cid-4btd2qwq><a href="/changelog-astro-public/changelog/github/2026-12-14-the-tab-follows-day-and-night" data-astro-cid-4btd2qwq><span class="entry-title" data-astro-cid-4btd2qwq>Psanctuary Church: the tab follows day and night, the phone icon goes light<span data-arr-new-tag hidden data-astro-cid-4btd2qwq></span></span><span class="entry-meta" data-astro-cid-4btd2qwq><span class="priority-badge priority-P3-low" data-astro-cid-4btd2qwq>Low</span><span class="entry-date tabular" data-astro-cid-4btd2qwq>2026-12-14</span><span class="entry-who" data-astro-cid-4btd2qwq><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="20"></arrival-avatar></span>Christopher with Alfred</span></span></a></li><li class="changelog-item" data-priority="P3-low" data-search="five priorities, in five colours, and a time of day for the order of a day christopher w, with alfred (claude code) <div class=&quot;tldr&quot;><i class=&quot;ph ph-palette&quot;></i> <span><strong>tl;dr:</strong> every entry in this record now carries one of five priorities, each in its own colour: critical in red, high in yellow, medium in green, low in blue and normal in violet. the list can be filtered by any of the five. entries of the same day can also be put in the order the work happened. every entry written before keeps the priority it had.</span></div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+## what changed
+
+**five priorities.** the record used three: high, medium and low. it now has five, the same five in every changelog of
+the homes looked after from here. from the most urgent: **critical** (red), **high** (yellow), **medium** (green, what an
+entry gets when none is named), **low** (blue) and **normal** (violet). on the list of entries each one shows as a small
+coloured chip with its word in it, so the colour is never the only sign. the buttons above the list that narrow it to one
+priority have all five, each with a dot of its colour.
+
+**nothing written before is changed.** every entry already here keeps the priority it was given, and the three older
+values stay valid for good, so nothing here can fail to build because of them. only the look of the chips is new: high is
+now yellow, medium green and low blue.
+
+**the order of a day.** an entry can now say, in `time`, the hour and minute of its day (for example `14:30`). entries of
+one day then list newest first by that time. an entry with no time keeps the order it had: by its file name.
+
+## why
+
+the old three could not tell an urgent matter from a high one, or a quiet note from an ordinary one, and a day with
+several entries came out in the order of their file names rather than the order of the work. the five-step scale and the
+time field were settled for every home's record on 6 december 2026, so each one reads the same way.
+
+## where to see it
+
+on the list of entries for any project in this record, under **changelog**: the priority chips beside each date, and the
+five buttons above the list. on an entry's own page the same chip sits beside its date. both schemes (the day and the
+night looks) were checked: the words on every chip read at 4.5 to 1 or better.
+
+</details>" data-astro-cid-4btd2qwq><a href="/changelog-astro-public/changelog/github/2026-12-13-five-priorities-and-a-time-of-day" data-astro-cid-4btd2qwq><span class="entry-title" data-astro-cid-4btd2qwq>Five priorities, in five colours, and a time of day for the order of a day<span data-arr-new-tag hidden data-astro-cid-4btd2qwq></span></span><span class="entry-meta" data-astro-cid-4btd2qwq><span class="priority-badge priority-P3-low" data-astro-cid-4btd2qwq>Low</span><span class="entry-date tabular" data-astro-cid-4btd2qwq>2026-12-13</span><span class="entry-who" data-astro-cid-4btd2qwq><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="20"></arrival-avatar></span>Christopher W, with Alfred (Claude Code)</span></span></a></li><li class="changelog-item" data-priority="P2-medium" data-search="the cookie in the corner: what these pages remember, what they fetch from elsewhere, and welcome at the foot of every page christopher with alfred <div class=&quot;tldr&quot;><i class=&quot;ph ph-cookie&quot;></i> <span><strong>tl;dr:</strong> a small drawn cookie at the bottom left of every page, on the entry portal and here, opens a card: everything these pages keep on your device, by name; what they fetch from other addresses, and why; and one button that asks them to keep nothing. a browser that sends global privacy control gets nothing kept at all. the card speaks both of the site's languages. and **welcome**, at the foot of every page and in the card, opens &quot;choose how you arrive&quot; again whenever you like: no private window needed.</span></div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+## 🍪 what these pages remember
+
+the cookie is a drawing and a button, not a cookie: these pages set none. press it (or reach it with tab and press enter) and a card opens, titled **what this site remembers**. it lists everything the pages keep on this device, under the real names your browser uses: the light, motion and contrast you chose, when you last visited (so the header can show what is new), and, once you have answered, your answer. beside each one it says what is there right now.
+
+the entry portal and this record of changes share one welcome kit and one storage, so they keep the same few things, and one answer covers both.
+
+## 🌐 what is fetched from elsewhere
+
+a row on the card, under that title, names every other address a page here asks for a file, and what comes from it: the typefaces, the icons, and the pictures of the people who made changes. your browser asks those addresses for the files as it would for any page. nothing else is sent: no trackers, no analytics, no forms. the list was checked against the pages themselves, in a browser, address by address.
+
+## ✋ ask this site not to remember
+
+one button, **ask this site not to remember**, clears everything on the list and from then on keeps only your answer. every visit then starts in the site's own light, and the welcome is offered once a visit. the same button reads **let this site remember again** afterwards. with global privacy control switched on in your browser, the pages take it as the same answer and keep nothing at all, not even the answer.
+
+## 🚪 welcome, whenever you like
+
+**welcome** now sits at the foot of every page, in the footer's groups and in the menu, and inside the cookie's card. it opens &quot;choose how you arrive&quot; again, so the light, the motion, the contrast and the language can be chosen afresh at any time. the welcome guide has the same button on its first page. because the way a welcome is remembered changed, everyone meets each welcome once more, one time; after that it is remembered as before, and your own choices stay as you left them.
+
+## 🗣️ in both languages
+
+the card's words, every item and every address are written in english and in spanish, and the cookie's name changes with the language you choose. the translations were written with an ai's help and are waiting for someone who speaks each language as their own to read them, like the rest of the site's translated words.
+
+</details>" data-astro-cid-4btd2qwq><a href="/changelog-astro-public/changelog/github/2026-12-13-the-cookie-and-welcome-at-the-foot" data-astro-cid-4btd2qwq><span class="entry-title" data-astro-cid-4btd2qwq>The cookie in the corner: what these pages remember, what they fetch from elsewhere, and Welcome at the foot of every page<span data-arr-new-tag hidden data-astro-cid-4btd2qwq></span></span><span class="entry-meta" data-astro-cid-4btd2qwq><span class="priority-badge priority-P2-medium" data-astro-cid-4btd2qwq>Medium</span><span class="entry-date tabular" data-astro-cid-4btd2qwq>2026-12-13</span><span class="entry-who" data-astro-cid-4btd2qwq><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="20"></arrival-avatar></span>Christopher with Alfred</span></span></a></li><li class="changelog-item" data-priority="P3-low" data-search="play it again christopher with alfred <div class=&quot;tldr&quot;><i class=&quot;ph ph-play&quot;></i> <span><strong>tl;dr:</strong> every picture on the github page of psanctuary church now has a small &quot;play it again&quot; link under it. it leads to a new page on the site, <a href=&quot;https://psanctuarychurch.github.io/replay/&quot;>play it again</a>, where each picture has a button that plays it from the start. pictures that play once when the page opens now also play again by themselves every three minutes.</span></div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+## what changed
+
+- **the picture at the top.** the spore print at the top of the github page already turns without end, so it is unchanged.
+- **the constellation** near the end of the page, one star for each repository, plays once and now again by itself every three minutes too.
+- **a button, on the site.** github allows no button on a profile page, so the link under each picture leads to
+  [psanctuarychurch.github.io/replay/](https://psanctuarychurch.github.io/replay/). there, each picture has its own button. nothing on that page is
+  fetched from anywhere else: the pictures are written into the page itself.
+- **less motion, if asked for.** anyone whose device asks for less motion sees every picture finished and still, on
+  github and on the new page, and nothing repeats. on the new page, the button says why.
+
+## why
+
+christopher asked that every picture's opening could be watched again, both by itself and with a button.
+
+## where to see it
+
+- the github page: [github.com/psanctuarychurch](https://github.com/psanctuarychurch)
+- the button: [psanctuarychurch.github.io/replay/](https://psanctuarychurch.github.io/replay/)
+
+</details>" data-astro-cid-4btd2qwq><a href="/changelog-astro-public/changelog/github/2026-12-13-play-it-again" data-astro-cid-4btd2qwq><span class="entry-title" data-astro-cid-4btd2qwq>Play it again<span data-arr-new-tag hidden data-astro-cid-4btd2qwq></span></span><span class="entry-meta" data-astro-cid-4btd2qwq><span class="priority-badge priority-P3-low" data-astro-cid-4btd2qwq>Low</span><span class="entry-date tabular" data-astro-cid-4btd2qwq>2026-12-13</span><span class="entry-who" data-astro-cid-4btd2qwq><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="20"></arrival-avatar></span>Christopher with Alfred</span></span></a></li><li class="changelog-item" data-priority="P3-low" data-search="one world, two rooms: the spore print in a room of its own christopher with alfred <div class=&quot;tldr&quot;><i class=&quot;ph ph-door-open&quot;></i> <span><strong>tl;dr:</strong> the picture at the top of the github page of psanctuary church keeps its spore print, its words and its motion, and now stands in a room of its own: a chapel: the spore print is seen as a rose window inside a pointed arch, gold light falls across a stone floor, two candles burn beside it, and threads of mycelium run beneath the floor.</span></div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+## what changed
+
+- **the same print, the same words.** nothing in the picture was taken away or redrawn.
+- **a room around it:** a chapel: the spore print is seen as a rose window inside a pointed arch, gold light falls across a stone floor, two candles burn beside it, and threads of mycelium run beneath the floor.
+- **one world.** psanctuary and psanctuary church share the spore print and the type. now they also share the same
+  threads of mycelium along the foot of their pictures, drawn alike, each in its own colours; around them, each has
+  its own room (the grove is the other one).
+- **less motion, if asked for.** anyone whose device asks for less motion sees the picture finished and still.
+
+## why
+
+christopher saw the two pictures side by side and asked for environments that are unified yet distinct.
+
+## where to see it
+
+- the github page: [github.com/psanctuarychurch](https://github.com/psanctuarychurch)
+
+</details>" data-astro-cid-4btd2qwq><a href="/changelog-astro-public/changelog/github/2026-12-13-one-world-two-rooms" data-astro-cid-4btd2qwq><span class="entry-title" data-astro-cid-4btd2qwq>One world, two rooms: the spore print in a room of its own<span data-arr-new-tag hidden data-astro-cid-4btd2qwq></span></span><span class="entry-meta" data-astro-cid-4btd2qwq><span class="priority-badge priority-P3-low" data-astro-cid-4btd2qwq>Low</span><span class="entry-date tabular" data-astro-cid-4btd2qwq>2026-12-13</span><span class="entry-who" data-astro-cid-4btd2qwq><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="20"></arrival-avatar></span>Christopher with Alfred</span></span></a></li><li class="changelog-item" data-priority="P2-medium" data-search="a pledge of support, receipts and taxes in the church's own words, and one door to the member network christopher w <div class=&quot;tldr&quot;><i class=&quot;ph ph-handshake&quot;></i> <span><strong>tl;dr:</strong> anyone can now sign a pledge of support for the church with a crypto wallet: free, nothing sent, nothing recorded, no counts. the donate page explains receipts and taxes, quoting the church's own legal notice and donation page. the member network is one link, for joining and signing in. and the church has a full profile on github and a contacts page.</span></div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+## 🤝 a pledge of support
+
+the new [pledge page](https://psanctuarychurch.github.io/pledge/) is a quiet way to stand with the church. you read a short pledge in the church's own words, connect a crypto wallet (a browser wallet, a phone wallet by qr code, or an email sign-in) and sign it:
+
+> i support psanctuary church: an inter-tradition church growing together around a sincere sacred mushroom practice, rooted in spiritual autonomy, peer support and communal care.
+
+signing is a message, not a transaction: no gas, no money, no contract. the signature is checked in your browser and then forgotten; nothing is sent, nothing is recorded, and the page never shows your wallet's address. there are no counts: a signature proves a wallet signed, not that a unique person did, so no number will appear until pledges can be published as records anyone can check. a small tool below the pledge checks any pledge's signature. a pledge isn't membership; membership is its own step, on psanctuary.org.
+
+## 🧾 receipts and taxes
+
+the [donate page](https://psanctuarychurch.github.io/donate/) ends with &quot;receipts and taxes&quot;, in the church's own words, quoted and linked: its [legal notice](https://www.psanctuary.org/legal-notice) describes psanctuary church as &quot;a lawfully incorporated 508(c)(1)(a) faith based organization&quot;, and its [donation page](https://ministries.psanctuary.org/donate) says &quot;all donations to psanctuary (as a 508(c)(1)(a)) are tax deductible&quot;, adding &quot;please consult and confirm with your cpa regarding all tax related benefits for you personally.&quot; for a receipt, email info@psanctuary.org with the date and amount of your gift. it isn't tax advice.
+
+## 🍄 one door to the member network
+
+**community** used to show two links to the member network on mighty networks, its front page and its membership plans. they turned out to be the same page for anyone not signed in, and both open the dashboard for members, so now there's one: **join or sign in on mighty networks**.
+
+## 📇 a profile and a contacts page
+
+the church's [github profile](https://github.com/psanctuarychurch) is now a full front page: a gold-framed banner, every door (portal, astrolog, changelog, library, map, ledger, donate, pledge, roadmap, sustainability, contacts, member community), the two organizations and what each is for, and who's who: eric o co-founded psanctuary with courtney m and athena; alana leads the maine frontier; christopher w the pennsylvania one. [contacts.md](https://github.com/psanctuarychurch/.github/blob/main/contacts.md) lists every way to reach the church, and **reach out** links it instead of a placeholder.
+
+## 🧭 smaller things
+
+- **donate and the welcome guide are always there**: in the footer, the navbar's more menu and the menu, on every page.
+- **the bottom strip says it scrolls.** on a phone, a soft fade and a small arrow show there's more to the side.
+- **these pages are planning to outlive any one person.** the [sustainability](/sustainability) page and the [roadmap](/roadmap) now say who holds the keys today (christopher w), and the steps to hand them to the church's own people, including the church's own wallet-connect project, one line in its settings.
+
+</details>" data-astro-cid-4btd2qwq><a href="/changelog-astro-public/changelog/github/2026-10-22-a-pledge-receipts-and-one-door" data-astro-cid-4btd2qwq><span class="entry-title" data-astro-cid-4btd2qwq>A pledge of support, receipts and taxes in the church&#39;s own words, and one door to the member network<span data-arr-new-tag hidden data-astro-cid-4btd2qwq></span></span><span class="entry-meta" data-astro-cid-4btd2qwq><span class="priority-badge priority-P2-medium" data-astro-cid-4btd2qwq>Medium</span><span class="entry-date tabular" data-astro-cid-4btd2qwq>2026-10-22</span><span class="entry-who" data-astro-cid-4btd2qwq><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="20"></arrival-avatar></span>Christopher W</span></span></a></li><li class="changelog-item" data-priority="P2-medium" data-search="a navbar on every page, a map with pictures, and one window for every way in christopher w <div class=&quot;tldr&quot;><i class=&quot;ph ph-compass&quot;></i> <span><strong>tl;dr:</strong> every page now has the same navbar, an icon on every link, folding into a menu button on smaller screens instead of wrapping. reach out and community each open one window with every way in. there's a map of everywhere these pages lead, with a picture of each, a page to give, and a roadmap. the what's-new count is now bright and hard to miss, and reading mode gained text sizes and shorter lines.</span></div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+## a navbar on every page
+
+the entry portal, every astrolog page and even the &quot;page not found&quot; pages now share one navbar: porch, changelog, library, ledger, map, a **get involved** menu (community, reach out, donate) and an **about** menu (roadmap, sustainability, psanctuary.org, the sibling organization and github). every link has an icon beside its words, in the navbar and in the footer.
+
+it never wraps into a second row. when a window gets narrower, the least-needed links slip into a **more** menu; below a laptop's width the whole bar folds into one **menu** button, which opens a panel of everything, grouped. the menus work from the keyboard: arrow keys move through them, and esc closes them and puts you back where you were.
+
+## one window for every way in
+
+**reach out**, wherever it appears, now opens one window with every way to reach the church: the contact form on psanctuary.org, and info@psanctuary.org (with a button that copies the address). a place for this organization's own contacts page is marked as a placeholder until there is one.
+
+**community** opens one window for the church's member network on mighty networks, with both of its doors: its public front page, where members sign in, and its membership plans, for joining. below it is a sneak peek at something further out: a small network of the community's own, on open protocols like lens and farcaster, paired with a dao, privacy first. no dates; a direction, not a promise.
+
+## a map with pictures
+
+the [map](/map) shows everywhere these pages lead, grouped: the two front doors, the record, the ways to get involved, and the places beyond github. each one shows the picture its link shows when you share it, so you can see where you're going before you go. the [entry portal has the same map](https://psanctuarychurch.github.io/map/), drawn from the same file.
+
+## a page to give
+
+the new [donate page](https://psanctuarychurch.github.io/donate/) points to the church's own giving page on psanctuary.org. below it is a thank-you list for anyone who'd like to be named for their gifts of time, skill or money; it's empty for now, and no one is ever listed without saying yes. a place to give from a crypto wallet is there too, marked &quot;coming soon&quot;. there's no wallet address on the page, on purpose: if you ever see one claiming to be ours, please check with us first.
+
+## where it's headed, and what keeps it running
+
+the [roadmap](/roadmap) says what comes next, without dates. the [sustainability](/sustainability) page writes down everything that keeps these pages alive (one access token that expires, two scheduled jobs, the shared kit, cached link previews), so none of it depends on anyone's memory. both are linked from the footer of every page.
+
+## what's new, louder
+
+coming back after a while? the count of what's new since your last visit is now a bright, filled pill in the header, with a small note under it the first time it appears, and the count also rides on the menu button. it glows gently a few times, and not at all when motion is set to still or reading mode is on.
+
+## reading, round two
+
+beside the reading switch (in the light and motion drawer and the welcome guide) there are now four **text sizes** and a **comfortable line length** switch, which keeps lines of text shorter with a little more room between them. reading mode turns on the shorter lines too, and puts them back when you leave it. both are in <kbd>/</kbd> search as well: type *text* or *line*.
+
+## the church's professional face
+
+the church holds two organizations on github, and they now say plainly how they differ. this one, psanctuarychurch, is the church's official home here, and its look stays calm: gold on violet-black, by candlelight or on print paper. its share cards are framed in a double gold hairline, with a quieter spore print. the sibling organization, [psanctuary](https://psanctuary.github.io/), is the playful, decentralized side, where experiments in community-owned tools take shape.
+
+</details>" data-astro-cid-4btd2qwq><a href="/changelog-astro-public/changelog/github/2026-10-13-a-navbar-a-map-and-one-window-for-every-way-in" data-astro-cid-4btd2qwq><span class="entry-title" data-astro-cid-4btd2qwq>A navbar on every page, a map with pictures, and one window for every way in<span data-arr-new-tag hidden data-astro-cid-4btd2qwq></span></span><span class="entry-meta" data-astro-cid-4btd2qwq><span class="priority-badge priority-P2-medium" data-astro-cid-4btd2qwq>Medium</span><span class="entry-date tabular" data-astro-cid-4btd2qwq>2026-10-13</span><span class="entry-who" data-astro-cid-4btd2qwq><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="20"></arrival-avatar></span>Christopher W</span></span></a></li><li class="changelog-item" data-priority="P2-medium" data-search="the ledger: every public change, in plain words christopher with alfred <div class=&quot;tldr&quot;><i class=&quot;ph ph-scroll&quot;></i> <span><strong>tl;dr:</strong> a new <a href=&quot;/changelog-astro-public/ledger&quot;>ledger</a> lists every public change to psanctuary church's code on github, in plain words: grouped by day and by kind, credited by first name, and linked to the change itself. it refreshes every day, and private work never appears in it.</span></div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+## what it is
+
+the [changelog](/changelog) tells the story of what changed and why, in a few careful entries. the [ledger](/ledger) is the step-by-step record underneath it: one line per change, for anyone who'd like to see the work as it happened without opening github.
+
+each line says what kind of change it was (look and feel, words and pages, records and docs, fixes, behind the scenes, and so on), what it did in plain words, who made it, when, and links to the change itself. you can narrow it by kind, by repository, or by searching.
+
+## what it leaves out
+
+- **anything private.** it reads only repositories github lists as public. the private sources behind this site are never asked for, whatever access the build has.
+- **noise.** merges, the automatic publishes that copy this site into place, bot chores, and a change paired with its own undo. the page says how many it left out.
+- **secrets-shaped text.** only the first line of each change is used, and anything that looks like an address, a key or a password is scrubbed first.
+
+## how it stays fresh
+
+the site now rebuilds once a day, even when nothing here changes, so the ledger always shows the latest public work. if github can't be reached during a build, the ledger falls back to the last saved copy and says so.
+
+</details>" data-astro-cid-4btd2qwq><a href="/changelog-astro-public/changelog/github/2026-10-12-the-ledger-every-public-change" data-astro-cid-4btd2qwq><span class="entry-title" data-astro-cid-4btd2qwq>The ledger: every public change, in plain words<span data-arr-new-tag hidden data-astro-cid-4btd2qwq></span></span><span class="entry-meta" data-astro-cid-4btd2qwq><span class="priority-badge priority-P2-medium" data-astro-cid-4btd2qwq>Medium</span><span class="entry-date tabular" data-astro-cid-4btd2qwq>2026-10-12</span><span class="entry-who" data-astro-cid-4btd2qwq><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="20"></arrival-avatar></span>Christopher with Alfred</span></span></a></li><li class="changelog-item" data-priority="P3-low" data-search="reading mode, and what's new since your last visit christopher with alfred <div class=&quot;tldr&quot;><i class=&quot;ph ph-book-open-text&quot;></i> <span><strong>tl;dr:</strong> one tap of the book button in the header now gives the calmest page: print paper, the spores at rest, more contrast, and no mycelium threads. coming back after a while, a small count beside the search button shows what's new since your last visit.</span></div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+## reading mode
+
+the book button sits beside the pointer button in the header, and there's a switch at the top of the light and motion drawer. one tap sets print paper, stops the spores, turns up the contrast and switches off the cursor effects, and the spore field fades back to a whisper. tap again and everything goes back to how you had it. your browser remembers it between visits, on the entry portal and here. it's also on the first-visit welcome, as &quot;just let me read&quot;, and in <kbd>/</kbd> search: type *read*.
+
+## what's new since your last visit
+
+a first visit shows nothing. when you come back, a small ✦ count appears before the search button if anything has been added since: changelog entries, library write-ups, or lines in the [ledger](/ledger). clicking it opens search with the new things on top, and new things are marked where they appear on the page. opening it clears the count.
+
+nothing about your visits leaves your browser: the time of your last visit is kept there, the same way your choice of light is.
+
+</details>" data-astro-cid-4btd2qwq><a href="/changelog-astro-public/changelog/github/2026-10-12-reading-mode-and-whats-new" data-astro-cid-4btd2qwq><span class="entry-title" data-astro-cid-4btd2qwq>Reading mode, and what&#39;s new since your last visit<span data-arr-new-tag hidden data-astro-cid-4btd2qwq></span></span><span class="entry-meta" data-astro-cid-4btd2qwq><span class="priority-badge priority-P3-low" data-astro-cid-4btd2qwq>Low</span><span class="entry-date tabular" data-astro-cid-4btd2qwq>2026-10-12</span><span class="entry-who" data-astro-cid-4btd2qwq><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="20"></arrival-avatar></span>Christopher with Alfred</span></span></a></li><li class="changelog-item" data-priority="P3-low" data-search="share one entry, and it arrives with its own spore print christopher with alfred <div class=&quot;tldr&quot;><i class=&quot;ph ph-share-network&quot;></i> <span><strong>tl;dr:</strong> every changelog entry and library write-up now has its own preview image, so a link shared in telegram, imessage or discord shows that entry's title, summary and who made it, beside a spore print grown just for it.</span></div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+## what you'll see
+
+paste the link to any entry or write-up into a chat, and the preview is a card made for it: the title, the one-line summary, the date and who made the change, on violet-black. each card's spore print is drawn from the entry's own address, so no two entries share a print, and the same entry always gets the same one.
+
+under each entry and write-up there's a **copy a link** button that does the copying for you. the [welcome guide](/#welcome) mentions it too, in its changelog and library step.
+
+## how it works
+
+the cards are drawn once, when the site is built, and published as ordinary images next to the pages. nothing is generated when someone opens a link, and nothing is tracked.
+
+## if a chat shows an old preview
+
+messengers remember previews. if telegram still shows an older preview, or none, for a link, send the link to [@webpagebot](https://t.me/webpagebot) in telegram and it fetches a fresh one.
+
+</details>" data-astro-cid-4btd2qwq><a href="/changelog-astro-public/changelog/github/2026-10-12-every-entry-shares-with-its-own-card" data-astro-cid-4btd2qwq><span class="entry-title" data-astro-cid-4btd2qwq>Share one entry, and it arrives with its own spore print<span data-arr-new-tag hidden data-astro-cid-4btd2qwq></span></span><span class="entry-meta" data-astro-cid-4btd2qwq><span class="priority-badge priority-P3-low" data-astro-cid-4btd2qwq>Low</span><span class="entry-date tabular" data-astro-cid-4btd2qwq>2026-10-12</span><span class="entry-who" data-astro-cid-4btd2qwq><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="20"></arrival-avatar></span>Christopher with Alfred</span></span></a></li><li class="changelog-item" data-priority="P2-medium" data-search="choose how you arrive: a welcome, / to search, and faces on every change christopher with alfred <div class=&quot;tldr&quot;><i class=&quot;ph ph-plant&quot;></i> <span><strong>tl;dr:</strong> first-time visitors to the entry portal and this astrolog now choose a light, a pace and a contrast before they arrive, can press / to search everything, can open a welcome guide any time, and see who made each change. the drifting spores and their mycelium threads now have an on/off switch of their own.</span></div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+## choose how you arrive
+
+the first time you open the entry portal or this astrolog, a short welcome asks how you'd like to arrive:
+
+- **a light.** every look here comes from a spore print. *spore print* is the violet-black a cap leaves on paper overnight, *print paper* is the white card it's taken on, and *candlelight* is amber and old gold, the sanctuary after dark. a fourth choice, *follow the day*, moves through them: paper by day, candlelight at dusk, spore print by night.
+- **a pace.** *still* lets the spores settle and stops everything. *drift* is the field as it's always been. *flush* brings more spores, longer threads and a brighter puff of spore dust. if your device asks for reduced motion, still is chosen for you.
+- **a contrast.** more contrast strengthens text and edges and quiets the spores behind the words.
+- **cursor effects.** move your pointer and mycelium threads reach out to the spores nearby, the way a mushroom's network grows underground. a pointer button in the header, beside the pause button, switches the threads and spore dust off on their own, and they rest whenever motion is still.
+
+the answer is remembered in your browser only, and it carries between the entry portal and this astrolog.
+
+## press / to search
+
+press <kbd>/</kbd> on any page, or ctrl k (⌘k on a mac), and start typing: every changelog entry, every library write-up, the people who made them, the main pages of psanctuary.org, and the member network. typing *light*, *still* or *contrast* changes the page itself. on the entry portal the same search reaches into this astrolog. on a phone, tap the magnifier in the header.
+
+## the welcome guide
+
+the light and motion drawer in the header (and the <kbd>?</kbd> key) opens an eight-step guide: what each site is, how the [changelog](/changelog) differs from the [library](/library), how to search, how to pick a light, motion and contrast, who made the changes, where the community talks, and the way to psanctuary.org. each step lights one gill of a little cap, so a finished tour lights all eight. the community step points to the church's member network on mighty networks, the way psanctuary.org describes it, and links the page that explains how to join. one space is left open on purpose: a few words of welcome from the church, whenever someone would like to write them.
+
+## faces on every change
+
+each entry now shows who made it, by first name: the github profile picture when the person has one linked, and a small spore print with their initials when they don't. eric and alana appear early, so the community can see how the record will look as more people take part.
+
+## one kit for every page
+
+all of this comes from one stylesheet and one script, served from the entry portal and loaded by both sites, so they can't drift apart. the spore field moved there too, so the portal and this astrolog share the very same spores.
+
+also new: a proper not-found page for this astrolog, which guesses what you were looking for and always leads back.
+
+</details>" data-astro-cid-4btd2qwq><a href="/changelog-astro-public/changelog/github/2026-10-12-choose-how-you-arrive" data-astro-cid-4btd2qwq><span class="entry-title" data-astro-cid-4btd2qwq>Choose how you arrive: a welcome, / to search, and faces on every change<span data-arr-new-tag hidden data-astro-cid-4btd2qwq></span></span><span class="entry-meta" data-astro-cid-4btd2qwq><span class="priority-badge priority-P2-medium" data-astro-cid-4btd2qwq>Medium</span><span class="entry-date tabular" data-astro-cid-4btd2qwq>2026-10-12</span><span class="entry-who" data-astro-cid-4btd2qwq><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="20"></arrival-avatar></span>Christopher with Alfred</span></span></a></li><li class="changelog-item" data-priority="P2-medium" data-search="the foundation is laid: psanctuary church gets a home on github christopher with alfred <div class=&quot;tldr&quot;><i class=&quot;ph ph-plant&quot;></i> <span><strong>tl;dr:</strong> psanctuary church now has a quiet, honest home on github: an organization profile, an entry portal at <a href=&quot;https://psanctuarychurch.github.io&quot;>psanctuarychurch.github.io</a>, and this changelog and library. none of it replaces <a href=&quot;https://www.psanctuary.org&quot;>psanctuary.org</a>. it's a place to keep the church's technical work in the open as it grows.</span></div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+## what was set up
+
+- **an organization profile.** the public face of `psanctuarychurch` on github, written from psanctuary.org's
+  own words rather than guesses.
+- **a members-only space**, for coordination that shouldn't be public.
+- **an entry portal** at [psanctuarychurch.github.io](https://psanctuarychurch.github.io) that points visitors to
+  psanctuary.org, this changelog, and the library.
+- **this changelog and library.** the source behind them stays private, and only the finished pages
+  are published, so drafts and internal notes can't slip out by accident. the
+  [library has a short write-up](/changelog-astro-public/library/how-this-changelog-stays-public-safe)
+  on how that works.
+
+## why there are two organizations
+
+the church holds two github organizations, `psanctuarychurch` and `psanctuary`, so the name stays safe
+while the work takes shape. both got the same setup on the same day, so either one can take the lead
+later without starting over.
+
+## what isn't decided yet
+
+- which of the two organizations becomes the main home.
+- what the first real project here will be.
+
+when either of those is settled, it'll be the next entry here.
+
+</details>" data-astro-cid-4btd2qwq><a href="/changelog-astro-public/changelog/github/2026-10-11-the-foundation-is-laid" data-astro-cid-4btd2qwq><span class="entry-title" data-astro-cid-4btd2qwq>The foundation is laid: Psanctuary Church gets a home on GitHub<span data-arr-new-tag hidden data-astro-cid-4btd2qwq></span></span><span class="entry-meta" data-astro-cid-4btd2qwq><span class="priority-badge priority-P2-medium" data-astro-cid-4btd2qwq>Medium</span><span class="entry-date tabular" data-astro-cid-4btd2qwq>2026-10-11</span><span class="entry-who" data-astro-cid-4btd2qwq><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="20"></arrival-avatar></span>Christopher with Alfred</span></span></a></li></ul><p class="no-results" id="no-results" hidden data-astro-cid-4btd2qwq>Nothing matches that search. Try fewer words, or pick "All".</p></section></main><!-- Every way around, in groups (drawn by the kit from org.js: footer.groups). --><div class="page-foot"><arrival-footer current="changelog"></arrival-footer></div><footer class="universal-footer"><div class="footer-inner"><span class="footer-brand">Psanctuary Church</span><a href="https://psanctuarychurch.github.io/"><i class="ph ph-house-simple" aria-hidden="true"></i> <span class="long">Entry </span>Portal</a><a href="/changelog-astro-public/"><i class="ph ph-door-open" aria-hidden="true"></i> Porch</a><a href="/changelog-astro-public/changelog"><i class="ph ph-clock-counter-clockwise" aria-hidden="true"></i> Changelog</a><a href="/changelog-astro-public/library"><i class="ph ph-books" aria-hidden="true"></i> Library</a><a href="/changelog-astro-public/ledger"><i class="ph ph-scroll" aria-hidden="true"></i> Ledger</a><a href="/changelog-astro-public/map"><i class="ph ph-map-trifold" aria-hidden="true"></i> Map</a><a href="https://psanctuary-member-community.mn.co/" data-arrival-open="community"><i class="ph ph-users-three" aria-hidden="true"></i> Community</a><a href="https://www.psanctuary.org/contact" data-arrival-open="contact"><i class="ph ph-envelope-simple" aria-hidden="true"></i> Reach out</a><a href="https://psanctuarychurch.github.io/donate/"><i class="ph ph-heart" aria-hidden="true"></i> Donate</a><a href="#arrive" data-arrival-open="splash"><i class="ph ph-hand-waving" aria-hidden="true"></i> <span data-arr-word="welcome">Welcome</span></a></div></footer><script src="/changelog-astro-public/cookie/remembers.js"></script><script src="/changelog-astro-public/cookie/cookie.js"></script></body></html><script type="module">var e=document.getElementById(`search-input`),t=document.querySelectorAll(`.filter-pill`),n=document.querySelectorAll(`.changelog-item`),r=document.getElementById(`no-results`),i=`all`;function a(){let t=e.value.trim().toLowerCase(),a=0;n.forEach(e=>{let n=(i===`all`||e.dataset.priority===i)&&(!t||(e.dataset.search??``).includes(t));e.hidden=!n,n&&a++}),r.hidden=a>0}e?.addEventListener(`input`,a),t.forEach(e=>e.addEventListener(`click`,()=>{t.forEach(e=>{e.classList.remove(`active`),e.setAttribute(`aria-pressed`,`false`)}),e.classList.add(`active`),e.setAttribute(`aria-pressed`,`true`),i=e.dataset.priority??`all`,a()}));</script>
